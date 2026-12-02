@@ -118,9 +118,9 @@ cardContent = [
         "assets/img/d17.jpg"
     ],
      [
-        "Alltså vilken sötnos!",
+        "Alltså vilka sötnosar!",
         "KcKu5",
-        "assets/img/d18.jpg"
+        "assets/img/d18.jpeg"
     ],
      [
         "Kan det här vara från någon marknad, tro? Tuff tuff!",
@@ -157,7 +157,7 @@ cardContent = [
 cheatContent = [
     [
         "Tomten säger att det inte är detta datum än!",
-        "assets/img/cheat.jpg"
+        "assets/img/cheat-3.jpeg"
     ],
     [
         "Sluta försöka kolla på framtida datum!",
